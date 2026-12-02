@@ -1,0 +1,6 @@
+{
+  "name": "GARANTÍA360",
+  "description": "Plataforma SaaS para la gestión integral de productos, facturas, garantías, mantenimientos y servicio técnico posventa en Colombia.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
